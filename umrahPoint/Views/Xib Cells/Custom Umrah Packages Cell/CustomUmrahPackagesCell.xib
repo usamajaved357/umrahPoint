@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Roboto-Bold.ttf">
+            <string>Roboto-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CustomUmrahPackagesCellNib" id="gTV-IL-0wX" customClass="CustomUmrahPackagesCell" customModule="UMRAHFLEX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="196" height="154"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="196" height="154"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="p3A-Hc-E0N" userLabel="containerView">
+                        <rect key="frame" x="0.0" y="0.0" width="196" height="154"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="service_selected_background" translatesAutoresizingMaskIntoConstraints="NO" id="eT4-CB-gFz" userLabel="frameImageView">
+                                <rect key="frame" x="0.0" y="0.0" width="196" height="154"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="custom_cell_background" translatesAutoresizingMaskIntoConstraints="NO" id="Rcc-jY-WZ7" userLabel="backgroundImage">
+                                <rect key="frame" x="-2" y="0.0" width="200" height="154"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="J8g-Cl-Www" userLabel="serviceImage">
+                                <rect key="frame" x="60" y="15" width="76" height="87.666666666666671"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MOx-pF-wP2" userLabel="serviceLabel">
+                                <rect key="frame" x="14.999999999999996" y="116.66666666666667" width="46.666666666666657" height="22.333333333333329"/>
+                                <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="19"/>
+                                <color key="textColor" red="0.16470588235294117" green="0.28235294117647058" blue="0.52549019607843139" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="check_box_hollow_blue" translatesAutoresizingMaskIntoConstraints="NO" id="A5V-Zt-99M" userLabel="checkBoxImage">
+                                <rect key="frame" x="155.33333333333334" y="114.33333333333333" width="25.666666666666657" height="26.999999999999986"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="check_mark_blue" translatesAutoresizingMaskIntoConstraints="NO" id="w8y-Al-PMf" userLabel="checkMarkImage">
+                                <rect key="frame" x="161" y="120.33333333333333" width="14.333333333333343" height="14.999999999999986"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="eT4-CB-gFz" secondAttribute="bottom" id="0JU-ui-l29"/>
+                            <constraint firstItem="w8y-Al-PMf" firstAttribute="centerY" secondItem="A5V-Zt-99M" secondAttribute="centerY" id="2Ck-2M-OIX"/>
+                            <constraint firstItem="MOx-pF-wP2" firstAttribute="leading" secondItem="p3A-Hc-E0N" secondAttribute="leading" constant="15" id="2hL-Vk-Fd2"/>
+                            <constraint firstItem="J8g-Cl-Www" firstAttribute="centerX" secondItem="p3A-Hc-E0N" secondAttribute="centerX" id="6Cm-sr-C0K"/>
+                            <constraint firstItem="eT4-CB-gFz" firstAttribute="top" secondItem="p3A-Hc-E0N" secondAttribute="top" id="8Mm-7e-2t1"/>
+                            <constraint firstAttribute="trailing" secondItem="eT4-CB-gFz" secondAttribute="trailing" id="JqB-s8-ZzR"/>
+                            <constraint firstAttribute="bottom" secondItem="MOx-pF-wP2" secondAttribute="bottom" constant="15" id="R3A-4Z-hQz"/>
+                            <constraint firstAttribute="bottom" secondItem="Rcc-jY-WZ7" secondAttribute="bottom" id="SuP-Fv-84V"/>
+                            <constraint firstItem="Rcc-jY-WZ7" firstAttribute="top" secondItem="p3A-Hc-E0N" secondAttribute="top" id="bsK-rn-amo"/>
+                            <constraint firstAttribute="trailing" secondItem="Rcc-jY-WZ7" secondAttribute="trailing" constant="-2" id="ck9-aG-DkT"/>
+                            <constraint firstItem="J8g-Cl-Www" firstAttribute="top" secondItem="p3A-Hc-E0N" secondAttribute="top" constant="15" id="dkV-NA-JgD"/>
+                            <constraint firstItem="A5V-Zt-99M" firstAttribute="centerY" secondItem="MOx-pF-wP2" secondAttribute="centerY" id="duH-az-ov7"/>
+                            <constraint firstItem="w8y-Al-PMf" firstAttribute="centerX" secondItem="A5V-Zt-99M" secondAttribute="centerX" id="iRj-4j-pfa"/>
+                            <constraint firstItem="eT4-CB-gFz" firstAttribute="leading" secondItem="p3A-Hc-E0N" secondAttribute="leading" id="ly9-LI-1er"/>
+                            <constraint firstItem="Rcc-jY-WZ7" firstAttribute="leading" secondItem="p3A-Hc-E0N" secondAttribute="leading" constant="-2" id="n4q-LQ-qtS"/>
+                            <constraint firstAttribute="trailing" secondItem="A5V-Zt-99M" secondAttribute="trailing" constant="15" id="pXI-a2-g6I"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="J8g-Cl-Www" firstAttribute="height" secondItem="gTV-IL-0wX" secondAttribute="height" multiplier="0.568182" id="8wr-qc-2x2"/>
+                <constraint firstItem="w8y-Al-PMf" firstAttribute="height" secondItem="gTV-IL-0wX" secondAttribute="height" multiplier="0.0972222" id="HkD-It-RbJ"/>
+                <constraint firstItem="A5V-Zt-99M" firstAttribute="height" secondItem="gTV-IL-0wX" secondAttribute="height" multiplier="0.173611" id="Tu6-eJ-yxC"/>
+                <constraint firstItem="p3A-Hc-E0N" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="V23-nX-u8B"/>
+                <constraint firstItem="p3A-Hc-E0N" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="a4u-eR-DeV"/>
+                <constraint firstItem="A5V-Zt-99M" firstAttribute="width" secondItem="gTV-IL-0wX" secondAttribute="width" multiplier="0.130208" id="gIP-Ae-Lbm"/>
+                <constraint firstItem="Rcc-jY-WZ7" firstAttribute="height" secondItem="gTV-IL-0wX" secondAttribute="height" id="jxP-Be-m3V"/>
+                <constraint firstItem="J8g-Cl-Www" firstAttribute="width" secondItem="gTV-IL-0wX" secondAttribute="width" multiplier="0.388601" id="mNi-FH-JRq"/>
+                <constraint firstAttribute="bottom" secondItem="p3A-Hc-E0N" secondAttribute="bottom" id="nwz-be-SMN"/>
+                <constraint firstItem="w8y-Al-PMf" firstAttribute="width" secondItem="gTV-IL-0wX" secondAttribute="width" multiplier="0.0729167" id="v5i-vL-GxE"/>
+                <constraint firstAttribute="trailing" secondItem="p3A-Hc-E0N" secondAttribute="trailing" id="wLE-Zs-daQ"/>
+            </constraints>
+            <size key="customSize" width="196" height="154"/>
+            <connections>
+                <outlet property="backgroundImageView" destination="Rcc-jY-WZ7" id="Swb-Qt-mfa"/>
+                <outlet property="checkBoxImageView" destination="A5V-Zt-99M" id="NYv-qm-L4T"/>
+                <outlet property="checkMarkImageView" destination="w8y-Al-PMf" id="7QW-dv-W4A"/>
+                <outlet property="containerView" destination="p3A-Hc-E0N" id="tFG-ic-2fq"/>
+                <outlet property="frameImageView" destination="eT4-CB-gFz" id="KpV-qX-n0w"/>
+                <outlet property="serviceImageView" destination="J8g-Cl-Www" id="hXH-7U-GT9"/>
+                <outlet property="serviceLabel" destination="MOx-pF-wP2" id="L8n-MO-Rgh"/>
+            </connections>
+            <point key="canvasLocation" x="90.07633587786259" y="39.436619718309863"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="check_box_hollow_blue" width="25" height="25"/>
+        <image name="check_mark_blue" width="14.666666984558105" height="15.333333015441895"/>
+        <image name="custom_cell_background" width="148" height="148"/>
+        <image name="service_selected_background" width="144" height="144"/>
+    </resources>
+</document>

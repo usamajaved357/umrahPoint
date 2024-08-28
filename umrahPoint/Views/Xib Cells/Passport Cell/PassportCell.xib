@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Roboto-Medium.ttf">
+            <string>Roboto-Medium</string>
+        </array>
+        <array key="Roboto-Regular.ttf">
+            <string>Roboto-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="PassportCellNib" rowHeight="89" id="KGk-i7-Jjw" customClass="PassportCell" customModule="UMRAHFLEX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="354" height="89"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="354" height="89"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZmE-Tv-BS9" userLabel="containerView">
+                        <rect key="frame" x="0.0" y="5" width="354" height="79"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Upload your Passport" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="w85-Sa-032">
+                                <rect key="frame" x="10" y="32.333333333333336" width="115" height="14.333333333333336"/>
+                                <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="12"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="20"/>
+                                </variation>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8v4-17-tOW">
+                                <rect key="frame" x="237" y="24.666666666666671" width="107" height="30"/>
+                                <color key="backgroundColor" red="0.93725490196078431" green="0.7803921568627451" blue="0.011764705882352941" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="FNn-vJ-ghS"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="12"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Choose File">
+                                    <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="20"/>
+                                </variation>
+                                <connections>
+                                    <action selector="chooseButtonPressed:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="xbE-FP-Bvs"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="w85-Sa-032" firstAttribute="centerY" secondItem="ZmE-Tv-BS9" secondAttribute="centerY" id="2u7-s2-qqL"/>
+                            <constraint firstItem="w85-Sa-032" firstAttribute="leading" secondItem="ZmE-Tv-BS9" secondAttribute="leading" constant="10" id="Elu-EJ-h3L"/>
+                            <constraint firstAttribute="trailing" secondItem="8v4-17-tOW" secondAttribute="trailing" constant="10" id="sl8-It-OFK"/>
+                            <constraint firstItem="8v4-17-tOW" firstAttribute="centerY" secondItem="w85-Sa-032" secondAttribute="centerY" id="y20-H9-YPi"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="ZmE-Tv-BS9" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="8DM-Ug-rEG"/>
+                    <constraint firstAttribute="bottom" secondItem="ZmE-Tv-BS9" secondAttribute="bottom" constant="5" id="KFd-Fu-vJv"/>
+                    <constraint firstItem="8v4-17-tOW" firstAttribute="width" secondItem="H2p-sc-9uM" secondAttribute="width" multiplier="0.30226" id="V3w-4S-WHs"/>
+                    <constraint firstItem="ZmE-Tv-BS9" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="Vkr-Ah-6bW"/>
+                    <constraint firstAttribute="trailing" secondItem="ZmE-Tv-BS9" secondAttribute="trailing" id="c1P-fM-d7l"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="chooseButtonOutlet" destination="8v4-17-tOW" id="C6W-Nn-bOf"/>
+                <outlet property="containerVIew" destination="ZmE-Tv-BS9" id="WPc-7A-pLt"/>
+                <outlet property="uploadLabel" destination="w85-Sa-032" id="gpg-Wt-LdZ"/>
+            </connections>
+            <point key="canvasLocation" x="-18.320610687022899" y="14.43661971830986"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

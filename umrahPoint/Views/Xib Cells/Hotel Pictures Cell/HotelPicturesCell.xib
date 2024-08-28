@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="HotelPicturesCellNib" id="gTV-IL-0wX" customClass="HotelPicturesCell" customModule="UMRAHFLEX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="254" height="124"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="254" height="124"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="8Oh-Tm-Axh">
+                        <rect key="frame" x="10" y="0.0" width="234" height="124"/>
+                    </imageView>
+                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="aCY-pq-xIB">
+                        <rect key="frame" x="117" y="52" width="20" height="20"/>
+                        <color key="tintColor" red="0.074509803921568626" green="0.20784313725490194" blue="0.4823529411764706" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="HjQ-RG-Npm"/>
+                            <constraint firstAttribute="width" constant="20" id="VCy-wa-RKF"/>
+                        </constraints>
+                    </activityIndicatorView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="8Oh-Tm-Axh" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="Hnn-nZ-MEV"/>
+                <constraint firstItem="aCY-pq-xIB" firstAttribute="centerY" secondItem="8Oh-Tm-Axh" secondAttribute="centerY" id="UHi-nz-Ds0"/>
+                <constraint firstAttribute="trailing" secondItem="8Oh-Tm-Axh" secondAttribute="trailing" constant="10" id="a8u-yX-0Th"/>
+                <constraint firstItem="8Oh-Tm-Axh" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="10" id="anC-19-R1u"/>
+                <constraint firstAttribute="bottom" secondItem="8Oh-Tm-Axh" secondAttribute="bottom" id="jcl-3J-Fjj"/>
+                <constraint firstItem="aCY-pq-xIB" firstAttribute="centerX" secondItem="8Oh-Tm-Axh" secondAttribute="centerX" id="nw3-sB-Lvf"/>
+            </constraints>
+            <size key="customSize" width="254" height="124"/>
+            <connections>
+                <outlet property="hotelImageView" destination="8Oh-Tm-Axh" id="Ef2-FK-a0j"/>
+                <outlet property="indicatorView" destination="aCY-pq-xIB" id="Rz4-oe-xlb"/>
+            </connections>
+            <point key="canvasLocation" x="166.41221374045801" y="24.647887323943664"/>
+        </collectionViewCell>
+    </objects>
+</document>

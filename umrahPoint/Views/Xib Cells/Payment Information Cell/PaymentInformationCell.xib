@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Roboto-Bold.ttf">
+            <string>Roboto-Bold</string>
+        </array>
+        <array key="Roboto-Medium.ttf">
+            <string>Roboto-Medium</string>
+        </array>
+        <array key="Roboto-Regular.ttf">
+            <string>Roboto-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="PaymentInformationCellNib" rowHeight="456" id="KGk-i7-Jjw" customClass="PaymentInformationCell" customModule="UMRAHFLEX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="483" height="456"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="483" height="456"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tb8-QF-PB1" userLabel="containerView">
+                        <rect key="frame" x="10" y="10" width="463" height="436"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="f1z-dq-cDX" userLabel="priceView">
+                                <rect key="frame" x="0.0" y="0.0" width="463" height="32"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue_cure_edges_bg" translatesAutoresizingMaskIntoConstraints="NO" id="XOs-sw-wu7">
+                                        <rect key="frame" x="0.0" y="0.0" width="463" height="32"/>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Payment Information" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pBZ-uV-pIV">
+                                        <rect key="frame" x="15" y="6.6666666666666679" width="152" height="19"/>
+                                        <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="16"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="28"/>
+                                        </variation>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="pBZ-uV-pIV" firstAttribute="centerY" secondItem="f1z-dq-cDX" secondAttribute="centerY" id="45h-kb-C2O"/>
+                                    <constraint firstAttribute="height" constant="32" id="J31-uC-vVl"/>
+                                    <constraint firstItem="pBZ-uV-pIV" firstAttribute="leading" secondItem="f1z-dq-cDX" secondAttribute="leading" constant="15" id="RFu-IS-lmK"/>
+                                    <constraint firstAttribute="bottom" secondItem="XOs-sw-wu7" secondAttribute="bottom" id="hOO-uu-1JR"/>
+                                    <constraint firstItem="XOs-sw-wu7" firstAttribute="leading" secondItem="f1z-dq-cDX" secondAttribute="leading" id="k4a-Zh-5PC"/>
+                                    <constraint firstItem="XOs-sw-wu7" firstAttribute="top" secondItem="f1z-dq-cDX" secondAttribute="top" id="pXf-YY-Rj2"/>
+                                    <constraint firstAttribute="trailing" secondItem="XOs-sw-wu7" secondAttribute="trailing" id="tPi-pq-1g9"/>
+                                </constraints>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="check_mark_icon 1" translatesAutoresizingMaskIntoConstraints="NO" id="ue5-jM-gQy">
+                                <rect key="frame" x="10" y="52" width="8" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="8" id="huV-VG-f6e"/>
+                                    <constraint firstAttribute="width" constant="8" id="wXm-tM-4qH"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Bank Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5cW-hz-ZJq">
+                                <rect key="frame" x="27.999999999999993" y="47.666666666666664" width="73.333333333333314" height="16.999999999999993"/>
+                                <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="UBL" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n3G-pb-v6s">
+                                <rect key="frame" x="28" y="69.666666666666671" width="25.333333333333329" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="check_mark_icon 1" translatesAutoresizingMaskIntoConstraints="NO" id="pjh-jC-pVd">
+                                <rect key="frame" x="10" y="101" width="8" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="8" id="CPy-d4-Mt3"/>
+                                    <constraint firstAttribute="height" constant="8" id="dMx-pv-nml"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Account Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nAS-jQ-C9G">
+                                <rect key="frame" x="28" y="96.666666666666671" width="84" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dunya Travels &amp; Tours PVT LTD" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="36T-6g-OFL">
+                                <rect key="frame" x="28" y="118.66666666666666" width="193.33333333333334" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="check_mark_icon 1" translatesAutoresizingMaskIntoConstraints="NO" id="D5e-OX-Puj">
+                                <rect key="frame" x="10" y="150" width="8" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="8" id="rsQ-TU-DQv"/>
+                                    <constraint firstAttribute="width" constant="8" id="tcq-3S-K7d"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Account Number" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bhv-2K-1Aq">
+                                <rect key="frame" x="27.999999999999993" y="145.66666666666666" width="106.33333333333331" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0109000261405851" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hM1-ay-a1D">
+                                <rect key="frame" x="28" y="167.66666666666666" width="126" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="check_mark_icon 1" translatesAutoresizingMaskIntoConstraints="NO" id="g0C-c6-5As">
+                                <rect key="frame" x="10" y="199" width="8" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="8" id="0Bv-6w-XGo"/>
+                                    <constraint firstAttribute="height" constant="8" id="mBe-jH-Tt9"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Account IBAN" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zcp-3G-b32">
+                                <rect key="frame" x="27.999999999999993" y="194.66666666666666" width="88.333333333333314" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="PK24UNIL0109000261405851" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uhE-th-ulI">
+                                <rect key="frame" x="28" y="216.66666666666666" width="190" height="17"/>
+                                <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="26"/>
+                                </variation>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="doted_line" translatesAutoresizingMaskIntoConstraints="NO" id="xQC-tF-ST7">
+                                <rect key="frame" x="28" y="243.66666666666666" width="415" height="1"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="iFS-pe-SEf"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0Zi-At-xhE" userLabel="moreView">
+                                <rect key="frame" x="28" y="254.66666666666669" width="385" height="12"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WEj-8c-Hy1">
+                                        <rect key="frame" x="0.0" y="0.0" width="103" height="12"/>
+                                        <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="10"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="More Payment Options">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="18"/>
+                                        </variation>
+                                        <connections>
+                                            <action selector="moreOptionButtonPressed:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="mrN-CG-fjq"/>
+                                        </connections>
+                                    </button>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="plus_icon" translatesAutoresizingMaskIntoConstraints="NO" id="A8p-qX-sYd">
+                                        <rect key="frame" x="108" y="2" width="8" height="8"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="8" id="8Dr-da-55z"/>
+                                            <constraint firstAttribute="height" constant="8" id="ovO-Ic-Wr1"/>
+                                        </constraints>
+                                    </imageView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pM1-MD-HSq" userLabel="lineView">
+                                        <rect key="frame" x="126" y="11" width="239" height="1"/>
+                                        <color key="backgroundColor" red="0.50980392156862742" green="0.50980392156862742" blue="0.50980392156862742" alpha="1" colorSpace="calibratedRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="1" id="z9u-bi-lbD"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="WEj-8c-Hy1" firstAttribute="top" secondItem="0Zi-At-xhE" secondAttribute="top" id="775-aA-VtZ"/>
+                                    <constraint firstAttribute="height" constant="12" id="7qI-a3-8Eb"/>
+                                    <constraint firstItem="A8p-qX-sYd" firstAttribute="centerY" secondItem="WEj-8c-Hy1" secondAttribute="centerY" id="JlQ-Fp-htf"/>
+                                    <constraint firstAttribute="trailing" secondItem="pM1-MD-HSq" secondAttribute="trailing" constant="20" id="LXG-hH-pHj"/>
+                                    <constraint firstAttribute="bottom" secondItem="pM1-MD-HSq" secondAttribute="bottom" id="QSf-0m-BfV"/>
+                                    <constraint firstItem="pM1-MD-HSq" firstAttribute="leading" secondItem="A8p-qX-sYd" secondAttribute="trailing" constant="10" id="XqE-Rc-x3z"/>
+                                    <constraint firstItem="WEj-8c-Hy1" firstAttribute="leading" secondItem="0Zi-At-xhE" secondAttribute="leading" id="oeX-X9-LB5"/>
+                                    <constraint firstAttribute="bottom" secondItem="WEj-8c-Hy1" secondAttribute="bottom" id="qXl-VS-w8L"/>
+                                    <constraint firstItem="A8p-qX-sYd" firstAttribute="leading" secondItem="WEj-8c-Hy1" secondAttribute="trailing" constant="5" id="rIK-o3-oMG"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="UV8-7N-udF" userLabel="tableViewContainer">
+                                <rect key="frame" x="0.0" y="276.66666666666669" width="463" height="132"/>
+                                <subviews>
+                                    <tableView clipsSubviews="YES" contentMode="scaleToFill" bounces="NO" scrollEnabled="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" style="plain" separatorStyle="none" allowsSelection="NO" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="NRU-T9-hjd">
+                                        <rect key="frame" x="0.0" y="0.0" width="463" height="132"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="132" id="7vM-cX-dD9"/>
+                                        </constraints>
+                                    </tableView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="NRU-T9-hjd" secondAttribute="bottom" id="LZa-NU-fVR"/>
+                                    <constraint firstItem="NRU-T9-hjd" firstAttribute="leading" secondItem="UV8-7N-udF" secondAttribute="leading" id="Ouy-dY-KI5"/>
+                                    <constraint firstAttribute="trailing" secondItem="NRU-T9-hjd" secondAttribute="trailing" id="c3Y-tf-Sue"/>
+                                    <constraint firstAttribute="height" priority="250" constant="132" id="fkS-WX-USE"/>
+                                    <constraint firstItem="NRU-T9-hjd" firstAttribute="top" secondItem="UV8-7N-udF" secondAttribute="top" id="kSd-ex-Sn7"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="nAS-jQ-C9G" firstAttribute="top" secondItem="n3G-pb-v6s" secondAttribute="bottom" constant="10" id="1q2-4l-ezA"/>
+                            <constraint firstAttribute="trailing" secondItem="xQC-tF-ST7" secondAttribute="trailing" constant="20" id="38R-Og-GAz"/>
+                            <constraint firstAttribute="trailing" secondItem="f1z-dq-cDX" secondAttribute="trailing" id="3bF-5G-njo"/>
+                            <constraint firstItem="UV8-7N-udF" firstAttribute="leading" secondItem="tb8-QF-PB1" secondAttribute="leading" id="4bS-z4-bex"/>
+                            <constraint firstItem="f1z-dq-cDX" firstAttribute="leading" secondItem="tb8-QF-PB1" secondAttribute="leading" id="7Ii-ip-d0f"/>
+                            <constraint firstItem="0Zi-At-xhE" firstAttribute="top" secondItem="xQC-tF-ST7" secondAttribute="bottom" constant="10" id="A4Y-hE-ZYs"/>
+                            <constraint firstItem="bhv-2K-1Aq" firstAttribute="leading" secondItem="D5e-OX-Puj" secondAttribute="trailing" constant="10" id="DVh-Zn-80f"/>
+                            <constraint firstItem="0Zi-At-xhE" firstAttribute="trailing" secondItem="xQC-tF-ST7" secondAttribute="trailing" constant="-30" id="Dzt-6Q-ztf"/>
+                            <constraint firstItem="zcp-3G-b32" firstAttribute="top" secondItem="hM1-ay-a1D" secondAttribute="bottom" constant="10" id="EcL-pX-TMI"/>
+                            <constraint firstItem="uhE-th-ulI" firstAttribute="leading" secondItem="zcp-3G-b32" secondAttribute="leading" id="HEf-Vr-Ohj"/>
+                            <constraint firstItem="uhE-th-ulI" firstAttribute="top" secondItem="zcp-3G-b32" secondAttribute="bottom" constant="5" id="HYz-kv-Ek5"/>
+                            <constraint firstItem="0Zi-At-xhE" firstAttribute="leading" secondItem="xQC-tF-ST7" secondAttribute="leading" id="K6b-gq-7ty"/>
+                            <constraint firstItem="UV8-7N-udF" firstAttribute="top" secondItem="0Zi-At-xhE" secondAttribute="bottom" constant="10" id="LCb-gP-gzA"/>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="UV8-7N-udF" secondAttribute="bottom" constant="10" id="Lu1-Ee-NwQ"/>
+                            <constraint firstItem="xQC-tF-ST7" firstAttribute="leading" secondItem="uhE-th-ulI" secondAttribute="leading" id="OMj-zy-xFD"/>
+                            <constraint firstItem="g0C-c6-5As" firstAttribute="centerY" secondItem="zcp-3G-b32" secondAttribute="centerY" id="Oqb-oG-Iot"/>
+                            <constraint firstItem="ue5-jM-gQy" firstAttribute="top" secondItem="f1z-dq-cDX" secondAttribute="bottom" constant="20" id="PSW-gB-t0Z"/>
+                            <constraint firstItem="nAS-jQ-C9G" firstAttribute="leading" secondItem="5cW-hz-ZJq" secondAttribute="leading" id="Phd-i3-dYb"/>
+                            <constraint firstItem="36T-6g-OFL" firstAttribute="top" secondItem="nAS-jQ-C9G" secondAttribute="bottom" constant="5" id="RRz-HP-JzT"/>
+                            <constraint firstItem="hM1-ay-a1D" firstAttribute="top" secondItem="bhv-2K-1Aq" secondAttribute="bottom" constant="5" id="Ruv-fW-2Vz"/>
+                            <constraint firstItem="5cW-hz-ZJq" firstAttribute="leading" secondItem="ue5-jM-gQy" secondAttribute="trailing" constant="10" id="S7s-Xf-kD7"/>
+                            <constraint firstItem="n3G-pb-v6s" firstAttribute="top" secondItem="5cW-hz-ZJq" secondAttribute="bottom" constant="5" id="SDC-NW-hgs"/>
+                            <constraint firstItem="5cW-hz-ZJq" firstAttribute="centerY" secondItem="ue5-jM-gQy" secondAttribute="centerY" id="X5W-jE-owd"/>
+                            <constraint firstItem="xQC-tF-ST7" firstAttribute="top" secondItem="uhE-th-ulI" secondAttribute="bottom" constant="10" id="eOZ-1m-owq"/>
+                            <constraint firstItem="bhv-2K-1Aq" firstAttribute="leading" secondItem="36T-6g-OFL" secondAttribute="leading" id="fo2-mQ-vXS"/>
+                            <constraint firstItem="nAS-jQ-C9G" firstAttribute="leading" secondItem="pjh-jC-pVd" secondAttribute="trailing" constant="10" id="glP-Bn-XNq"/>
+                            <constraint firstItem="ue5-jM-gQy" firstAttribute="leading" secondItem="tb8-QF-PB1" secondAttribute="leading" constant="10" id="h3v-e4-NcA"/>
+                            <constraint firstItem="f1z-dq-cDX" firstAttribute="top" secondItem="tb8-QF-PB1" secondAttribute="top" id="hqp-dD-0ZJ"/>
+                            <constraint firstItem="n3G-pb-v6s" firstAttribute="leading" secondItem="5cW-hz-ZJq" secondAttribute="leading" id="hvi-49-ndH"/>
+                            <constraint firstItem="D5e-OX-Puj" firstAttribute="centerY" secondItem="bhv-2K-1Aq" secondAttribute="centerY" id="lHN-aj-8jm"/>
+                            <constraint firstItem="zcp-3G-b32" firstAttribute="leading" secondItem="hM1-ay-a1D" secondAttribute="leading" id="lhr-5o-BJY"/>
+                            <constraint firstItem="pjh-jC-pVd" firstAttribute="centerY" secondItem="nAS-jQ-C9G" secondAttribute="centerY" id="lnQ-HZ-GO8"/>
+                            <constraint firstItem="hM1-ay-a1D" firstAttribute="leading" secondItem="bhv-2K-1Aq" secondAttribute="leading" id="mb5-9v-G9a"/>
+                            <constraint firstItem="bhv-2K-1Aq" firstAttribute="top" secondItem="36T-6g-OFL" secondAttribute="bottom" constant="10" id="ocA-Gh-Q54"/>
+                            <constraint firstItem="36T-6g-OFL" firstAttribute="leading" secondItem="nAS-jQ-C9G" secondAttribute="leading" id="syi-XF-Log"/>
+                            <constraint firstItem="zcp-3G-b32" firstAttribute="leading" secondItem="g0C-c6-5As" secondAttribute="trailing" constant="10" id="taw-5D-fSN"/>
+                            <constraint firstAttribute="trailing" secondItem="UV8-7N-udF" secondAttribute="trailing" id="vtJ-Ya-M4n"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="tb8-QF-PB1" secondAttribute="bottom" constant="10" id="C89-SV-R4d"/>
+                    <constraint firstItem="tb8-QF-PB1" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="Rhq-Yu-0X4"/>
+                    <constraint firstItem="tb8-QF-PB1" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="j8x-GZ-8PS"/>
+                    <constraint firstAttribute="trailing" secondItem="tb8-QF-PB1" secondAttribute="trailing" constant="10" id="xm1-hb-TNA"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="accountNumberLabel" destination="hM1-ay-a1D" id="LcW-Lu-1d6"/>
+                <outlet property="accountTitleLabel" destination="36T-6g-OFL" id="K1a-Lv-F6P"/>
+                <outlet property="bankNameLabel" destination="n3G-pb-v6s" id="oZf-IS-DLc"/>
+                <outlet property="containerView" destination="tb8-QF-PB1" id="9ew-TL-C5I"/>
+                <outlet property="ibanLabel" destination="uhE-th-ulI" id="IDI-2U-bkC"/>
+                <outlet property="moreOptionButtonOutlet" destination="WEj-8c-Hy1" id="mCe-6J-Mas"/>
+                <outlet property="moreView" destination="0Zi-At-xhE" id="8zG-7Q-Q2t"/>
+                <outlet property="moreViewHeightAnchor" destination="7qI-a3-8Eb" id="tlp-SG-6EE"/>
+                <outlet property="moreViewTopAnchor" destination="A4Y-hE-ZYs" id="9gM-a3-LwL"/>
+                <outlet property="tableView" destination="NRU-T9-hjd" id="wgV-U5-Zsg"/>
+                <outlet property="tableViewContainerTopAnchor" destination="kSd-ex-Sn7" id="BVx-Zs-OzK"/>
+                <outlet property="tableViewContainerView" destination="UV8-7N-udF" id="brc-uU-XSv"/>
+                <outlet property="tableViewHeightAnchor" destination="7vM-cX-dD9" id="PPz-pR-TAO"/>
+            </connections>
+            <point key="canvasLocation" x="80.152671755725194" y="143.66197183098592"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="blue_cure_edges_bg" width="332" height="36"/>
+        <image name="check_mark_icon 1" width="8" height="8"/>
+        <image name="doted_line" width="350" height="1.3333333730697632"/>
+        <image name="plus_icon" width="8" height="8"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
