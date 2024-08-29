@@ -1,6 +1,0 @@
-framework module Pods_UMRAHFLEX {
-  umbrella header "Pods-UMRAHFLEX-umbrella.h"
-
-  export *
-  module * { export * }
-}
